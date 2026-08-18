@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Auto1_6376115.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="15" BackgroundColor="Bisque">
+
+            <Label Text="Aplicación de Suma" TextColor="Black" 
+                   FontSize="24" 
+                   HorizontalOptions="Center" />
+
+            <Entry x:Name="entry1" 
+                   Placeholder="Ingrese el primer número" 
+                   Keyboard="Numeric" />
+
+            <Entry x:Name="entry2" 
+                   Placeholder="Ingrese el segundo número" 
+                   Keyboard="Numeric" />
+
+            <Entry x:Name="entryResultado" 
+                   Placeholder="Resultado" 
+                   IsReadOnly="True" />
+
+            <Button Text="Sumar" 
+                    Clicked="OnSumarClicked" BackgroundColor="Azure" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
